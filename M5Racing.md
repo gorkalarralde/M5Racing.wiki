@@ -1,4 +1,3 @@
-# M5Racing
 M5Stack DAS Racing summary:
 
  - Data Acquisition System and Analysis
